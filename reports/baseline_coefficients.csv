@@ -1,24 +1,24 @@
 feature,coefficient
-net rating diff (pre-game),0.628
-away rest,-0.079
-home off + away def: ortg,0.079
-away off + home def: efg,-0.075
-away off + home def: par3,-0.066
-away off + home def: ortg,-0.065
-home off + away def: orb_pct,0.064
-home off + away def: tov_pct,-0.058
-away off + home def: tov_pct,0.057
-home off + away def: efg,0.057
+net rating diff (pre-game),0.437
+home off + away def: ortg,0.121
+away off + home def: ortg,-0.119
+home off + away def: efg,0.095
+away off + home def: efg,-0.092
+away off + home def: tov_pct,0.07
+home off + away def: tov_pct,-0.069
+away off + home def: par3,-0.062
+away rest,-0.061
 away opp_strength,-0.055
 away pace,0.054
-home rest,0.045
-away was_home,0.041
-home opp_strength,0.039
-home off + away def: ftr,0.037
-home was_home,-0.032
-home rest,0.031
-home off + away def: par3,0.029
-away off + home def: ftr,-0.027
-away off + home def: orb_pct,-0.014
-away rest,-0.011
-home pace,-0.004
+home off + away def: orb_pct,0.05
+home off + away def: ftr,0.042
+home was_home,-0.041
+away was_home,0.037
+home off + away def: par3,0.034
+home rest,0.032
+away off + home def: ftr,-0.032
+home opp_strength,0.03
+away off + home def: orb_pct,-0.03
+home rest,0.016
+home pace,0.001
+away rest,0.001

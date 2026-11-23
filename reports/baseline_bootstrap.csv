@@ -1,4 +1,4 @@
 comparison,log_loss_diff,ci_low,ci_high,significant
 Net ratings and rest - Home team (reference),-0.0557,-0.0665,-0.0444,True
-Static averages - Home team (reference),-0.0588,-0.0698,-0.0466,True
-Static averages - Net ratings and rest,-0.0031,-0.0063,1e-04,False
+Static averages - Home team (reference),-0.0575,-0.068,-0.0464,True
+Static averages - Net ratings and rest,-0.0019,-0.0057,0.0019,False

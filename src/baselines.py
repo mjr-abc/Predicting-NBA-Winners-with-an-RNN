@@ -123,22 +123,23 @@ def calibration_plot(y, preds, path):
 
     colors = {"Net ratings and rest": "#2a78d6", "Static averages": "#eb6834"}
     edges = np.linspace(0, 1, 11)
-    fig, ax = plt.subplots(figsize=(4.2, 4.0), dpi=200)
-    ax.plot([0, 1], [0, 1], ls="--", lw=1, color="#9a9a96", label="perfect calibration")
+    fig, ax = plt.subplots(figsize=(4.2, 3.2), dpi=200)           # same size as the other plots
+    ax.plot([0, 1], [0, 1], ls="--", lw=1, color="#9a9a96", label="perfect")
     for name, p in preds.items():
         b = np.clip(np.digitize(p, edges) - 1, 0, 9)
         rows = [(p[b == i].mean(), y[b == i].mean(), (b == i).sum())
                 for i in range(10) if (b == i).sum() >= 20]       # skip near-empty bins
         px, py, n = map(np.array, zip(*rows))
         ax.plot(px, py, lw=2, marker="o", ms=5, color=colors[name], label=name)
-    ax.set_xlabel("Predicted P(home win)")
-    ax.set_ylabel("Observed home-win rate")
-    ax.set_xlim(0, 1); ax.set_ylim(0, 1)
+    ax.set_xlabel("Predicted P(home win)", fontsize=10)
+    ax.set_ylabel("Observed home-win rate", fontsize=10)
+    ax.set_xlim(0.1, 0.95); ax.set_ylim(0.1, 0.95)               # zoom on the range with data
+    ax.tick_params(labelsize=9)
     ax.grid(color="#e6e5e0", lw=0.6)
     for s in ["top", "right"]:
         ax.spines[s].set_visible(False)
     ax.legend(frameon=False, fontsize=8, loc="upper left")
-    ax.set_title("Calibration on validation seasons", fontsize=10)
+    ax.set_title("Calibration on validation", fontsize=10)
     fig.tight_layout()
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path)

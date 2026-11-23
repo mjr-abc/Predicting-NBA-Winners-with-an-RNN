@@ -1,4 +1,4 @@
 model,C,train_log_loss,train_brier,train_accuracy,val_log_loss,val_brier,val_accuracy
 Home team (reference),,0.6736,0.2403,0.5986,0.6788,0.2429,0.5855
 Net ratings and rest,0.003,0.6008,0.2072,0.6706,0.6231,0.2168,0.6479
-Static averages,0.003,0.5983,0.2062,0.6756,0.62,0.2155,0.6541
+Static averages,0.001,0.6002,0.2069,0.6748,0.6213,0.2161,0.6504
