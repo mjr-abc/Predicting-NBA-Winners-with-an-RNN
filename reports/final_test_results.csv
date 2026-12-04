@@ -1,0 +1,6 @@
+model,log_loss,brier,accuracy
+Home team,0.6881,0.2475,0.5512
+(1) Net ratings and rest,0.6156,0.2137,0.6553
+(2) Static averages,0.615,0.2136,0.6535
+(3) Shared LSTM,0.6134,0.2128,0.6549
+(4) Shared LSTM + bilinear,0.6126,0.2125,0.6516
