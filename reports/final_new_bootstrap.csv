@@ -1,0 +1,9 @@
+comparison,diff,low,high,significant
+(2) Static averages vs (1) Net ratings and rest,0.0019,-0.011,0.0162,False
+(3) Shared LSTM vs (1) Net ratings and rest,-0.0018,-0.0139,0.0112,False
+(4) Shared LSTM + bilinear vs (3) Shared LSTM,-0.001,-0.0087,0.0056,False
+(4) Shared LSTM + bilinear vs (2) Static averages,-0.0047,-0.0162,0.0061,False
+(1) Net ratings and rest vs Home team,-0.0355,-0.1101,0.0412,False
+(2) Static averages vs Home team,-0.0336,-0.1094,0.0443,False
+(3) Shared LSTM vs Home team,-0.0373,-0.1146,0.0401,False
+(4) Shared LSTM + bilinear vs Home team,-0.0383,-0.1113,0.0348,False
